@@ -29,3 +29,6 @@ Step 7: Start the consul container in the consul machine
 
 ****Bootstrap mode in Consul server
 * https://www.consul.io/docs/guides/bootstrapping.html
+
+****List of nodes on the Cluster
+* docker run swarm list consul://$(docker-machine ip consul-machine):8500
