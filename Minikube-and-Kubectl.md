@@ -1,20 +1,23 @@
-**Download and install VirtualBox **
+**Download and install VirtualBox**
 https://www.virtualbox.org/wiki/Downloads
 
-**Download Kubectl** (https://kubernetes.io/docs/tasks/tools/install-kubectl/)
+**Download Kubectl** (https://kubernetes.io/docs/tasks/tools/install-kubectl/)  
 curl -LO https://storage.googleapis.com/kubernetes-release/release/$(curl -s https://storage.googleapis.com/kubernetes-release/release/stable.txt)/bin/darwin/amd64/kubectl
 
-chmod +x ./kubectl 
-sudo mv ./kubectl /usr/local/bin
+chmod +x ./kubectl   
+sudo mv ./kubectl /usr/local/bin  
 
-**Install Minikube**
-curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.21.0/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
+**Install Minikube**  
+curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.21.0/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/  
 
-**Then to start the cluster:** 
+**Then to start the cluster:**   
 minikube start
 
-**Access Minikube Dasshboard**
-minikube dashboard
-=========================================
-=========================================
+**Access Minikube Dasshboard**  
+minikube dashboard  
+
+**Access a deployed service**  
+minikube service SERVICE_NAME  
+
+
 
